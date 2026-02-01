@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo Lengkap CSS Flexbox</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background: #f4f4f4;
+    }
+
+    h2 {
+      margin-top: 50px;
+    }
+
+    .note {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    .container {
+      display: flex;
+      border: 2px dashed #333;
+      height: 150px;
+      margin-bottom: 30px;
+      background: white;
+    }
+
+    .box {
+      width: 60px;
+      height: 60px;
+      background: steelblue;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      margin: 5px;
+    }
+
+    /* Variasi */
+    .row { flex-direction: row; }
+    .column { flex-direction: column; }
+
+    .jc-start { justify-content: flex-start; }
+    .jc-center { justify-content: center; }
+    .jc-end { justify-content: flex-end; }
+    .jc-between { justify-content: space-between; }
+    .jc-around { justify-content: space-around; }
+    .jc-evenly { justify-content: space-evenly; }
+
+    .ai-start { align-items: flex-start; }
+    .ai-center { align-items: center; }
+    .ai-end { align-items: flex-end; }
+    .ai-stretch { align-items: stretch; }
+
+    .stretch .box {
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Demo Lengkap CSS Flexbox</h1>
+
+<!-- FLEX DIRECTION -->
+<h2>1️⃣ flex-direction</h2>
+
+<p class="note">row (default)</p>
+<div class="container row">
+  <div class="box">1</div>
+  <div class="box">2</div>
+  <div class="box">3</div>
+</div>
+
+<p class="note">column</p>
+<div class="container column">
+  <div class="box">1</div>
+  <div class="box">2</div>
+  <div class="box">3</div>
+</div>
+
+<!-- JUSTIFY CONTENT -->
+<h2>2️⃣ justify-content (arah utama)</h2>
+
+<p class="note">flex-start</p>
+<div class="container row jc-start">
+  <div class="box">1</div>
+  <div class="box">2</div>
+  <div class="box">3</div>
+</div>
+
+<p class="note">center</p>
+<div class="container row jc-center">
+  <div class="box">1</div>
+  <div class="box">2</div>
+  <div class="box">3</div>
+</div>
+
+<p class="note">space-between</p>
+<div class="container row jc-between">
+  <div class="box">1</div>
+  <div class="box">2</div>
+  <div class="box">3</div>
+</div>
+
+<p class="note">space-around</p>
+<div class="container row jc-around">
+  <div class="box">1</div>
+  <div class="box">2</div>
+  <div class="box">3</div>
+</div>
+
+<p class="note">space-evenly</p>
+<div class="container row jc-evenly">
+  <div class="box">1</div>
+  <div class="box">2</div>
+  <div class="box">3</div>
+</div>
+
+<!-- ALIGN ITEMS -->
+<h2>3️⃣ align-items (arah silang)</h2>
+
+<p class="note">flex-start (rata atas)</p>
+<div class="container row ai-start">
+  <div class="box">1</div>
+  <div class="box">2</div>
+  <div class="box">3</div>
+</div>
+
+<p class="note">center (tengah vertikal)</p>
+<div class="container row ai-center">
+  <div class="box">1</div>
+  <div class="box">2</div>
+  <div class="box">3</div>
+</div>
+
+<p class="note">flex-end (rata bawah)</p>
+<div class="container row ai-end">
+  <div class="box">1</div>
+  <div class="box">2</div>
+  <div class="box">3</div>
+</div>
+
+<p class="note">stretch (default)</p>
+<div class="container row ai-stretch stretch">
+  <div class="box">1</div>
+  <div class="box">2</div>
+  <div class="box">3</div>
+</div>
+
+<!-- KOMBINASI -->
+<h2>4️⃣ Kombinasi flex-direction + justify + align</h2>
+
+<p class="note">column + center + center</p>
+<div class="container column jc-center ai-center">
+  <div class="box">A</div>
+  <div class="box">B</div>
+</div>
+
+</body>
+</html>

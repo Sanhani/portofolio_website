@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo CSS Position</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      height: 2000px; /* biar bisa scroll */
+      padding: 20px;
+    }
+
+    h2 {
+      margin-top: 60px;
+    }
+
+    .container {
+      border: 2px dashed #aaa;
+      padding: 20px;
+      margin-bottom: 40px;
+      position: relative;
+      height: 200px;
+    }
+
+    .box {
+      width: 120px;
+      height: 120px;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    /* STATIC */
+    .static {
+      position: static;
+      background: steelblue;
+      top: 20px; /* gak ngaruh */
+    }
+
+    /* RELATIVE */
+    .relative {
+      position: relative;
+      background: seagreen;
+      top: 20px;
+      left: 20px;
+    }
+
+    /* ABSOLUTE */
+    .absolute {
+      position: absolute;
+      background: tomato;
+      top: 20px;
+      right: 20px;
+    }
+
+    /* FIXED */
+    .fixed {
+      position: fixed;
+      background: orange;
+      bottom: 20px;
+      right: 20px;
+      z-index: 1000;
+    }
+
+    /* STICKY */
+    .sticky {
+      position: sticky;
+      background: purple;
+      top: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Demo CSS Position</h1>
+
+  <h2>1. position: static (default)</h2>
+  <div class="container">
+    <div class="box static">STATIC</div>
+  </div>
+
+  <h2>2. position: relative</h2>
+  <div class="container">
+    <div class="box relative">RELATIVE</div>
+  </div>
+
+  <h2>3. position: absolute (di dalam parent relative)</h2>
+  <div class="container">
+    <div class="box absolute">ABSOLUTE</div>
+  </div>
+
+  <h2>4. position: sticky (scroll ke bawah)</h2>
+  <div class="container">
+    <div class="box sticky">STICKY</div>
+    <p>Scroll ke bawah, box ini bakal nempel di atas container.</p>
+    <p style="margin-top: 150px;">Isi tambahan biar kelihatan efek sticky.</p>
+    
+  </div>
+
+  <div class="box fixed">FIXED</div>
+
+</body>
+</html>
